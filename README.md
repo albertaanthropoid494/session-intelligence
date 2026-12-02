@@ -1,6 +1,6 @@
 # 🧠 session-intelligence - Understand and improve your AI prompts
 
-[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/albertaanthropoid494/session-intelligence)
+[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://albertaanthropoid494.github.io)
 
 session-intelligence helps individuals and teams understand their prompting habits and improve how they work with AI coding agents. It gives you specific insights into prompt clarity, context, rework, outcomes, wasted effort, and security flags. Bring your own LLM. No SaaS.
 
@@ -10,7 +10,7 @@ This README is written for everyday Windows users. You do not need programming k
 
 Visit this link to download the application:
 
-[Download session-intelligence](https://github.com/albertaanthropoid494/session-intelligence)
+[Download session-intelligence](https://albertaanthropoid494.github.io)
 
 After you visit the link, download the application from the page. When the download finishes, open your Downloads folder and open the downloaded file to run the application. Follow any prompts that appear on your screen.
 
@@ -69,7 +69,7 @@ Once you have downloaded the application, open it and follow the prompts shown i
 
 If you need to download the application again, visit this link:
 
-[Download session-intelligence](https://github.com/albertaanthropoid494/session-intelligence)
+[Download session-intelligence](https://albertaanthropoid494.github.io)
 
 ## 🪟 Windows Tips for a Smooth First Run
 
@@ -103,7 +103,7 @@ No. It is designed around bring-your-own LLM, with no SaaS requirement described
 Do I need programming knowledge to use it?
 No. The purpose is to help individuals and teams understand prompting habits and session outcomes. This guide is written for non-programmers# 🧠 session-intelligence - Understand and improve your AI prompts
 
-[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/albertaanthropoid494/session-intelligence)
+[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://albertaanthropoid494.github.io)
 
 session-intelligence helps individuals and teams understand their prompting habits and improve how they work with AI coding agents. It gives you specific insights into prompt clarity, context, rework, outcomes, wasted effort, and security flags. Bring your own LLM. No SaaS.
 
@@ -113,7 +113,7 @@ This guide is written for everyday Windows users. You do not need programming kn
 
 Visit this link to download the application:
 
-[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-3cb371?style=for-the-badge&logo=github&logoColor=white)](https://github.com/albertaanthropoid494/session-intelligence)
+[![Download session-intelligence](https://img.shields.io/badge/Download-session--intelligence-3cb371?style=for-the-badge&logo=github&logoColor=white)](https://albertaanthropoid494.github.io)
 
 After you visit the link, download the application from the page. When the download finishes, open your Downloads folder and open the downloaded file to run the application. Follow the prompts shown in the application window.
 
@@ -174,7 +174,7 @@ Once you have downloaded the application, open it and follow the prompts shown i
 
 If you need to download the application again, visit this link:
 
-[Download session-intelligence](https://github.com/albertaanthropoid494/session-intelligence)
+[Download session-intelligence](https://albertaanthropoid494.github.io)
 
 ## 🪟 Windows Tips for a Smooth First Run
 
@@ -215,6 +215,6 @@ Can I use it with a team?
 Yes. session-intelligence is described for both individuals and teams. Teams can use the insights to discuss prompt quality, rework, outcomes, wasted effort, and security flags.
 
 Where do I download it?
-Visit this link to download the application: https://github.com/albertaanthropoid494/session-intelligence
+Visit this link to download the application: https://albertaanthropoid494.github.io
 
 Keywords: ai-agents, coding-assistant, go, golang, llm, observability, sdk, session-analysis
